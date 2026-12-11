@@ -103,16 +103,16 @@ const MainFooter = ({ theme: propTheme }: MainFooterProps) => {
           <p className="text-sm text-muted-foreground">
             © 2025 Pata Technologies (Pty) Ltd. All rights reserved.
           </p>
-          <div className="flex items-center gap-6">
-            <a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+          <div className="flex flex-wrap justify-center md:justify-end items-center gap-4 md:gap-6">
+            <Link to="/privacy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Privacy Policy
-            </a>
-            <a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            </Link>
+            <Link to="/terms" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Terms of Service
-            </a>
-            <a href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            </Link>
+            <Link to="/cookies" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Cookie Policy
-            </a>
+            </Link>
           </div>
         </div>
       </div>

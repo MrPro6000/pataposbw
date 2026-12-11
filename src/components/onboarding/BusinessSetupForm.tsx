@@ -856,9 +856,9 @@ const BusinessSetupForm = ({ userId, onComplete }: BusinessSetupFormProps) => {
                     />
                     <label htmlFor="terms" className="text-sm text-muted-foreground cursor-pointer">
                       I agree to the{" "}
-                      <a href="#" className="text-primary hover:underline">Terms and Conditions</a>
+                      <a href="/terms" target="_blank" rel="noreferrer" className="text-primary hover:underline">Terms and Conditions</a>
                       {" "}and{" "}
-                      <a href="#" className="text-primary hover:underline">Privacy Policy</a>
+                      <a href="/privacy" target="_blank" rel="noreferrer" className="text-primary hover:underline">Privacy Policy</a>
                       , and agree to join PATA as a merchant.
                     </label>
                   </div>

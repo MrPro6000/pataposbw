@@ -26,6 +26,7 @@ import KYC from "./pages/KYC";
 import NotFound from "./pages/NotFound";
 import BusinessSetup from "./pages/BusinessSetup";
 import PaymentLinkPage from "./pages/PaymentLinkPage";
+import { PrivacyPolicy, TermsOfService, CookiePolicy } from "./pages/Legal";
 
 // Dashboard pages
 import DashboardHome from "./pages/dashboard/DashboardHome";
@@ -78,6 +79,9 @@ const AppContent = () => {
       <Route path="/business-type" element={<BusinessType />} />
       <Route path="/about" element={<About />} />
       <Route path="/shop" element={<Shop />} />
+      <Route path="/privacy" element={<PrivacyPolicy />} />
+      <Route path="/terms" element={<TermsOfService />} />
+      <Route path="/cookies" element={<CookiePolicy />} />
 
       <Route path="/login" element={<Auth mode="login" />} />
       <Route path="/signup" element={<Auth mode="signup" />} />
