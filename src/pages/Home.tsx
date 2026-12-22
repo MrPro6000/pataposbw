@@ -147,6 +147,7 @@ const Home = () => {
 
 
       <PataMobileServices
+        note="By 2027, we will be able to offer eSIM."
         eyebrow="The software"
         title={
           <>

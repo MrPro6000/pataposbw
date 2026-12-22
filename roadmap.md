@@ -16,3 +16,4 @@
 - [x] Public site: "Products" nav is now a dropdown — Physical Products (/physical-products, the one-platform/pataPOS/payment-terminals page) and Software Products (/software-products, the software services page); old /products and /software redirect
 - [x] Software Products page: added a "Pata Mobile" section (sister system for bulk digital services) listing capabilities only — no pricing, no new pages
 - [x] Pata Mobile section: four services (automated invoicing, bulk data, bulk airtime & distribution, SIM distribution) each explained in two sentences inside the animated panel
+- [x] Add "By 2027, we will be able to offer eSIM" note to the homepage services list only

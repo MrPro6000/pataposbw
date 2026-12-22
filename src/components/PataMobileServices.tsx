@@ -67,6 +67,7 @@ type Props = {
   intro?: React.ReactNode;
   ctaLabel?: string;
   ctaTo?: string;
+  note?: React.ReactNode;
 };
 
 export default function PataMobileServices({
@@ -75,6 +76,7 @@ export default function PataMobileServices({
   intro = "A separate system in the Pata family for invoices, reports, digital receipts and bulk distribution. Explore its eight services below.",
   ctaLabel,
   ctaTo = "/software-products",
+  note,
 }: Props) {
   return (
     <section
@@ -106,6 +108,15 @@ export default function PataMobileServices({
               <ServiceCard key={service.name} service={service} index={index} />
             ))}
           </div>
+
+          {note && (
+            <AnimatedSection delay={0.15} className="relative mt-6">
+              <p className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-sm font-medium text-foreground">
+                <span className="rounded-full bg-primary px-2 py-0.5 text-xs font-semibold text-primary-foreground">Coming soon</span>
+                {note}
+              </p>
+            </AnimatedSection>
+          )}
 
           {ctaLabel && (
             <AnimatedSection delay={0.2} className="relative mt-10">
